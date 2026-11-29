@@ -96,6 +96,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
 
+- [Evolving Profile](https://github.com/ccygod/evolving-profile) - Local-first AI Memory OS & live-reloading MCP server (MIT, 0 bytes to cloud) shared across Claude Code, Codex, Antigravity & MCP: master router + layered maps, 5D conditional preferences (hard guardrails & exceptions), 3-layer scenario summaries, bi-temporal entity graph, tiered Recall (164ms)/Research, independent Agent process memory & 0.5s live Prompt Journey trace graph (94.6% PersonaMem-32K, 75K-memory governance).
 # Programming Languages & Frameworks
 
 ## Beginner-Friendly Resources :baby:
