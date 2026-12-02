@@ -396,4 +396,6 @@ Instructions :
 | 362 | **Sebastian Hermida** | Spain | UX Designer | [Github](https://github.com/sbastn) |
 
 
+| 363 | **fendouai** | — | Resource contributor (AI-assisted) | [GitHub](https://github.com/fendouai) |
+
 ###  Thanks, you did a great job. Please consider giving a :star: if you :heart::yellow_heart: our efforts.
