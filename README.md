@@ -2113,6 +2113,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Glassdoor Interviews](https://www.glassdoor.co.in/Interview/index.htm) - Company-specific interview experiences
     - [AmbitionBox](https://www.ambitionbox.com/) - Interview experiences and company reviews
     - [LinkedIn Interview Prep](https://www.linkedin.com/interview-prep/)
+    - [Opus Technical Work Samples](https://github.com/ParseForge/opus-technical-work-samples) - MIT-licensed 60-minute runnable technical work samples and scoring rubrics for senior AI, backend, and full-stack engineering roles
 
 
 ## ⭐ Star History
