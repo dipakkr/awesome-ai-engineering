@@ -81,6 +81,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 > A curated list of AI tools and platforms to enhance your productivity
 
 - **AI Tool Directories and Resources**
+    - [Botstest](https://botstest.com/) - Robotics and embodied AI directory with robot model profiles, development resources, datasets, and learning roadmaps.
     - [ToolJunction](https://www.tooljunction.io/) - Comprehensive directory of AI tools
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools) - Curated collection of AI tools and resources
 
