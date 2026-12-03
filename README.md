@@ -209,6 +209,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Transformers Course | Hugging Face](https://huggingface.co/course/chapter1)
     - [Prompt Engineering for Developers | OpenAI](https://platform.openai.com/docs/guides/prompt-engineering)
     - [Mastering LLMs | YouTube (AssemblyAI)](https://www.youtube.com/watch?v=zjkBMFhNj_g)
+    - [Claude Certification Practice Exams](https://aicertexams.com/) - Free Claude certification mock tests covering 4 tracks + CCDV-P with per-option explanations
 
 - **Best GitHub Repositories to Follow**
     - [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM)
