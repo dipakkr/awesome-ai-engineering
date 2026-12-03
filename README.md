@@ -2113,6 +2113,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Glassdoor Interviews](https://www.glassdoor.co.in/Interview/index.htm) - Company-specific interview experiences
     - [AmbitionBox](https://www.ambitionbox.com/) - Interview experiences and company reviews
     - [LinkedIn Interview Prep](https://www.linkedin.com/interview-prep/)
+    - [ATS Resume Templates (MIT)](https://github.com/poetsc/ats-resume-templates) - 15 open-source single-column `.docx` & Markdown templates for internships, new grads, software engineering, and academic CVs
 
 
 ## ⭐ Star History
