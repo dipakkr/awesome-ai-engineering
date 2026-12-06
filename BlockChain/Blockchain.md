@@ -44,7 +44,7 @@ A tip before watching all the resources : Bitcoin!=Blockchain, that means blockc
 + What is Blockchain Technology: https://www.coindesk.com/information/what-is-blockchain-technology/
 
 
-## For setting up truffle for ethereum-test Blockchain developement
+## For setting up truffle for ethereum-test Blockchain development
 **Requisites**
 + **npm** 
   - before npm install node.js

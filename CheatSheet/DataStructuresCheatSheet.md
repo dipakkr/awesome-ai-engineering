@@ -30,7 +30,7 @@ _Best way to learn any data structure is to read about it first, understand it a
 	- [Comrades- III](https://www.hackerearth.com/practice/data-structures/advanced-data-structures/segment-trees/practice-problems/algorithm/comrades-iii/) - 					     **Hard**
   - [Hash Table-Problems](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/practice-problems/algorithm/xsquare-and-palindromes-insertion/)-  **A good question on implementaion of hashing from hackerearth.**
 
-**Refrences to some nice book (Free .pdf FILE) of Data Structure :**
+**References to some nice book (Free .pdf FILE) of Data Structure :**
 
 **1.** ["Data Structures and Algorithms Made Easy: Data Structures and Algorithmic Puzzles” by Narasimha Karumanchi.](https://www.docdroid.net/ZPfHmS5/data-structures-and-algorithms-narasimha-karumanchi.pdf#page=230)
 
