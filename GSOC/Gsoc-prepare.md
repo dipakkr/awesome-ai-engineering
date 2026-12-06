@@ -11,7 +11,7 @@ must have interest in some sub-field (Machine/Deep learning,
 
 📌## Align your learning of tech stack and knowledge as required for that project or preferably choose the one that aligns with yours.
 
-📌## Head over to that project’s source code repository, setup the Dev-environment, read the docs and other relevant terial extensively.
+📌## Head over to that project’s source code repository, setup the Dev-environment, read the docs and other relevant material extensively.
 
 📌## Get totally familiar with source code(will be intimidating at first but can get really easy if you do second step thoroughly).
 

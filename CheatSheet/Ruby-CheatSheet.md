@@ -42,7 +42,7 @@ string[0..-2]       | get characters within a range - first index is starting, s
 METHOD              | FUNCTION
 --------------------|---------------------------------------------------------------------
 .abs                | returns the absolute (positive) version of an integar/float
-.round              | rounds float to a given precisio in decimal digits, default is 0 - for example, _.round(2) -> two decimal places_
+.round              | rounds float to a given precision in decimal digits, default is 0 - for example, _.round(2) -> two decimal places_
 
 
 ## Array Methods
