@@ -296,6 +296,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [MetaMask](https://metamask.io/) - Ethereum wallet and gateway
 - [Remix IDE](https://remix.ethereum.org/) - Online Solidity IDE
 - [Foundry](https://book.getfoundry.sh/) - Fast Ethereum toolkit
+- [Bittensor Subnet Cost Observatory](https://github.com/xgbtxy/bittensor-subnet-cost-observatory) - Live Bittensor dTAO subnet economics, L1 Subtensor SCALE telemetry, and decentralized AI inference cost observatory with Streamable HTTP MCP server
 
 ## Best GitHub Repositories
 - [Solidity Patterns](https://github.com/fravoll/solidity-patterns)
