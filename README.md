@@ -335,6 +335,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Nmap](https://nmap.org/) - Network discovery and security auditing
 - [Wireshark](https://www.wireshark.org/) - Network protocol analyzer
 - [Metasploit](https://www.metasploit.com/) - Penetration testing framework
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Zero-key remote MCP server (`https://x402.fored.id/mcp`) with 61+ x402 Base USDC API routes and 115+ MCP tools for DNS/TLS, supply-chain, and API security audits (free limited previews + pay-per-call full audits)
 
 ---
 
