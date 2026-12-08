@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+  - [Wander AI API Troubleshooting & Cost Guide](https://github.com/floracunningham5-svg/ai-api-troubleshooting-and-cost-guide) - Zero-dependency Python API health checker, retry template, 4K image scripts, and a [free online cost calculator](https://tool.wanderai.shop).
 
 # Programming Languages & Frameworks
 
