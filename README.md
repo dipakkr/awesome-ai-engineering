@@ -88,6 +88,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [ChatGPT](https://www.tooljunction.io/ai-tools/chatgpt) - Advanced AI chatbot for conversations and tasks
     - [Midjourney](https://www.tooljunction.io/ai-tools/midjourney) - AI art generation platform
     - [RunwayML](https://www.tooljunction.io/ai-tools/runwayml) - Creative tools for AI-powered content creation
+    - [Mint Modeler](https://mint.gg/) - AI 3D model generator with 8,573+ free CC0 1.0 GLB models, hosted MCP server (`https://mcp.mint.gg/mcp`), and developer REST API
     - [InVideo](https://www.tooljunction.io/ai-tools/invideo) - AI-powered video creation platform
     - [ToolBaz](https://www.tooljunction.io/ai-tools/toolbaz) - Collection of AI-powered productivity tools
 
