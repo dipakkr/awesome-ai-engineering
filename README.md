@@ -793,6 +793,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Scaler Topics](https://www.scaler.com/topics/) -  Platform to access free Resouces to coding tutorials
 - [ERD Lab](https://www.erdlab.io/) - Free cloud based entity relationship diagram (ERD) tool made for students.
 - [OneCompiler](https://www.onecompiler.com/) - An online compiler supporting over 70 programming languages, perfect for running quick code snippets and practicing data structures.
+- [bigonotes](https://bigonotes.com/) - Free notes on DSA, system design, AI and CS concepts for interview prep
 
 ### Tutorials & Practice
 - [Visual Algo](https://visualgo.net/en) - Understanding DS & Algo through animations.
