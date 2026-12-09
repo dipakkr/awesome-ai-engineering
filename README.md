@@ -86,6 +86,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 
 - **Popular AI Tools**
     - [ChatGPT](https://www.tooljunction.io/ai-tools/chatgpt) - Advanced AI chatbot for conversations and tasks
+    - [Floo](https://getfloo.com/docs/guides/mcp) - Build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP
     - [Midjourney](https://www.tooljunction.io/ai-tools/midjourney) - AI art generation platform
     - [RunwayML](https://www.tooljunction.io/ai-tools/runwayml) - Creative tools for AI-powered content creation
     - [InVideo](https://www.tooljunction.io/ai-tools/invideo) - AI-powered video creation platform
