@@ -95,7 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
-    - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - Open-source Model Context Protocol server and CLI connecting Claude, ChatGPT & Cursor to 600,000+ live global roles and stated-pay benchmarks
+    - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - Open-source Model Context Protocol server and CLI connecting Claude, ChatGPT & Cursor to 500,000+ live global roles across 28 global markets and stated-pay benchmarks
 
 # Programming Languages & Frameworks
 
