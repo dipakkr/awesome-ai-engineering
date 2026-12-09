@@ -107,6 +107,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [freeCodeCamp](https://www.freecodecamp.org/) - Free coding curriculum
 - [Scratch](https://scratch.mit.edu/) - Visual programming for kids and beginners
 - [Khan Academy Computing](https://www.khanacademy.org/computing) - Computer science fundamentals
+- [SpecStream](https://specstream.ai): Live web data engine with cited web search, page extraction, structured datasets, and MCP support for teams and AI agents.
 
 ## Python
 
