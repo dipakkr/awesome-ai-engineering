@@ -335,6 +335,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Nmap](https://nmap.org/) - Network discovery and security auditing
 - [Wireshark](https://www.wireshark.org/) - Network protocol analyzer
 - [Metasploit](https://www.metasploit.com/) - Penetration testing framework
+- [oleg-x402-tools](https://x402.fored.id) - Deterministic x402 payment-gated security/dev utility APIs & MCP tools
 
 ---
 
