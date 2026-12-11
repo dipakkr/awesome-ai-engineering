@@ -78,6 +78,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 
 # AI Tools and Resources
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 > A curated list of AI tools and platforms to enhance your productivity
 
 - **AI Tool Directories and Resources**
