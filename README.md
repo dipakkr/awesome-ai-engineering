@@ -102,6 +102,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 
 > **Perfect for absolute beginners!** These resources assume no prior programming knowledge.
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [Progate](https://progate.com/) - Interactive coding lessons for multiple languages
 - [Codecademy](https://www.codecademy.com/) - Hands-on coding practice
 - [freeCodeCamp](https://www.freecodecamp.org/) - Free coding curriculum
