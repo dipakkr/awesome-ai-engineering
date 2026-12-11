@@ -186,6 +186,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Openreview](https://openreview.net/)
     - [Research Papers with code](https://github.com/zziz/pwc)
     - [Papers with code](https://paperswithcode.com/)
+    - [Paper Notes](https://github.com/zhaoyang97/Paper-Notes) - Structured reading notes on thousands of top-tier AI/ML/LLM/CV conference papers (also available at [papernotes.org](https://papernotes.org/) and [en.papernotes.org](https://en.papernotes.org/))
 
 -  **Test ML Models on Datasets**
     - [Kaggle](https://www.kaggle.com/)
