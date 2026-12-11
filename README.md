@@ -57,6 +57,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Cybersecurity & Ethical Hacking](#cybersecurity--ethical-hacking)
 - [Cloud Computing & DevOps](#cloud-computing--devops)
 - [Modern Frontend Technologies](#modern-frontend-technologies)
+- [AgentAtlas](https://agentatlas.dev) - Open directory of MCP servers and AI agents with one-paste install configs
 
 ### 🔍 **Quick Access**
 - [Beginner-Friendly Resources](#beginner-friendly-resources)
