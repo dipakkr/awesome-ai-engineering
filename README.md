@@ -296,6 +296,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [MetaMask](https://metamask.io/) - Ethereum wallet and gateway
 - [Remix IDE](https://remix.ethereum.org/) - Online Solidity IDE
 - [Foundry](https://book.getfoundry.sh/) - Fast Ethereum toolkit
+- [Holosol SuperRPC & FTL](https://holosol.xyz) - Zero-API-key Solana and 13-EVM JSON-RPC plus 78-endpoint Solana DeFi composer (ftl.holosol.xyz) paid per call via x402 USDC, with Streamable HTTP MCP servers and open-source agent adapters ([holosol-adapters](https://github.com/staccDOTsol/holosol-adapters))
 
 ## Best GitHub Repositories
 - [Solidity Patterns](https://github.com/fravoll/solidity-patterns)
