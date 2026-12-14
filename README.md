@@ -1155,6 +1155,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 |6| [Atal Innovation challenge](http://aim.gov.in/overview.php) | NITI, AYOG |
 |7| [Global Entrepreneurship Bootcamp](https://gebootcamp.com/) | Malaysia |
 |8| [Inova Metrópole](https://inova.imd.ufrn.br/parque/inova/) | IMD/UFRN, Brazil |
+|9| [Creditable Builder Program](https://creditable.vc/apply) | Creditable, global. Free to apply with an idea or demo. Optional support in exchange for 7% equity under a separate agreement. |
 
 # Internship Programs
 
@@ -1759,6 +1760,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 |6| [Atal Innovation challenge](http://aim.gov.in/overview.php) | NITI, AYOG |
 |7| [Global Entrepreneurship Bootcamp](https://gebootcamp.com/) | Malaysia |
 |8| [Inova Metrópole](https://inova.imd.ufrn.br/parque/inova/) | IMD/UFRN, Brazil |
+|9| [Creditable Builder Program](https://creditable.vc/apply) | Creditable, global. Free to apply with an idea or demo. Optional support in exchange for 7% equity under a separate agreement. |
 
 ---
 
