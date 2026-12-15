@@ -2113,6 +2113,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Glassdoor Interviews](https://www.glassdoor.co.in/Interview/index.htm) - Company-specific interview experiences
     - [AmbitionBox](https://www.ambitionbox.com/) - Interview experiences and company reviews
     - [LinkedIn Interview Prep](https://www.linkedin.com/interview-prep/)
+- [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 
 ## ⭐ Star History
