@@ -90,6 +90,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [RunwayML](https://www.tooljunction.io/ai-tools/runwayml) - Creative tools for AI-powered content creation
     - [InVideo](https://www.tooljunction.io/ai-tools/invideo) - AI-powered video creation platform
     - [ToolBaz](https://www.tooljunction.io/ai-tools/toolbaz) - Collection of AI-powered productivity tools
+    - [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform with AI account research, verified contact enrichment, email/LinkedIn sequences, REST API, and [Remote MCP Server](https://github.com/Autotouch-AI/autotouch-mcp)
 
 - **Best GitHub Repositories for AI Tools**
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
