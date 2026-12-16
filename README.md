@@ -138,6 +138,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 	- [ Python  Course by IIT M | You Tube ](https://www.youtube.com/watch?v=8ndsDXohLMQ&list=PLZ2ps__7DhBb2cXAu5PevO_mzgS3Fj3Fs)
 	- [ Real Python ](https://realpython.com/)
 	- [ Finxter Learn, Train and get feedback ](https://finxter.com/)
+	- [Paul's Python Course](https://paulspythoncourse.com) - Free, browser-based course where you learn by building 116 projects, from print() to machine learning
     - [Python Tutor  | For Visualization](https://pythontutor.com/visualize.html#mode=edit)
     - [Code Combat (Python and JavaScript options)](https://codecombat.com/)
     - [Python Interview Questions](https://www.interviewbit.com/python-interview-questions/)
