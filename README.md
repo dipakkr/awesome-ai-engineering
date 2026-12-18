@@ -226,6 +226,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 
 - **Tools and Playgrounds to Test LLMs**
     - [OpenAI Playground](https://platform.openai.com/playground)
+    - [Gold VM Manager](https://goldvmmanager.com/) - Free open-source macOS/Windows base that runs Claude Code/OpenCode agents inside isolated Apple Silicon VMs; a $29 add-on exposes them as sub-agents for one-line task dispatch from Codex/Antigravity/DeepSeekHarness. ([GitHub](https://github.com/wbw20000/gold-vm-manager))
     - [Hugging Face Inference Playground](https://huggingface.co/models)
     - [Replicate](https://replicate.com/)
     - [Google AI Studio (Gemini)](https://makersuite.google.com/)
