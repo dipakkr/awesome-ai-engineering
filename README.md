@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted MCP server providing a shared context plane (memory, indexed codebase, docs, decisions, and stale-memory detection) for coding agents including Claude Code, Codex, Cursor, and Gemini CLI.
 
 # Programming Languages & Frameworks
 
