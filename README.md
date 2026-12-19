@@ -231,6 +231,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Google AI Studio (Gemini)](https://makersuite.google.com/)
     - [Anthropic Console (Claude)](https://claude.ai/)
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
+    - [LiteLLM (Open-Source Rust-Core AI Gateway for 140+ LLMs)](https://github.com/BerriAI/litellm)
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
 
 
