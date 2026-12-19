@@ -1,4 +1,4 @@
-<h1 align="center"> A to Z Resources for Students </h1>
+﻿<h1 align="center"> A to Z Resources for Students </h1>
 
 <p align="center">
   <a href="https://github.com/dipakkr/A-to-Z-Resources-for-Students/stargazers"><img src="https://img.shields.io/github/stars/dipakkr/A-to-Z-Resources-for-Students?style=social" alt="GitHub stars"></a>
@@ -81,6 +81,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 > A curated list of AI tools and platforms to enhance your productivity
 
 - **AI Tool Directories and Resources**
+    - [AI Catly](https://aicatly.com) - Bilingual AI tools directory with 5,193+ tools organized into 210 task scenarios, including pricing and pros/cons for each entry
     - [ToolJunction](https://www.tooljunction.io/) - Comprehensive directory of AI tools
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools) - Curated collection of AI tools and resources
 
