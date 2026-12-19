@@ -81,6 +81,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 > A curated list of AI tools and platforms to enhance your productivity
 
 - **AI Tool Directories and Resources**
+    - [indian-statute-mcp](https://github.com/kinverylong-ai/indian-statute-mcp) - Zero-dependency Node.js STDIO MCP server (with Docker and `.mcpb` bundle) indexing starter sections of Indian DPDP Act 2023, IT Act 2000, and MSMED Act 2006.
     - [ToolJunction](https://www.tooljunction.io/) - Comprehensive directory of AI tools
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools) - Curated collection of AI tools and resources
 
