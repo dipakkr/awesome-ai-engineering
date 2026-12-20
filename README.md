@@ -232,6 +232,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Anthropic Console (Claude)](https://claude.ai/)
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
+    - [XChips (Edge AI Chip LLM Benchmark)](https://xchips.org/) - Open-source (MIT), physics-calibrated Roofline benchmark (2.00% MAPE) comparing 82 edge SoCs & NPUs across 15 local LLMs with explicit quantization and Pure AR vs. MTP separation
 
 
 
