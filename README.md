@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android AI coding agent combining native ARM64 Codex CLI, an isolated no-root Android virtual display, a BYOK Dot/Muse cloud-computer companion, and full self-compiling APK source (`codex-go-source`)
 
 # Programming Languages & Frameworks
 
