@@ -335,6 +335,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Nmap](https://nmap.org/) - Network discovery and security auditing
 - [Wireshark](https://www.wireshark.org/) - Network protocol analyzer
 - [Metasploit](https://www.metasploit.com/) - Penetration testing framework
+- [Xcelcor](https://xcelcor.com) - Free security news and no-sign-up checks: scam alerts, data breaches, exploited flaws, FTC-backed phone lookup, website and SPF/DKIM/DMARC email grading. Free API and MCP server.
 
 ---
 
