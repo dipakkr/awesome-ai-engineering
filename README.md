@@ -89,6 +89,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Midjourney](https://www.tooljunction.io/ai-tools/midjourney) - AI art generation platform
     - [RunwayML](https://www.tooljunction.io/ai-tools/runwayml) - Creative tools for AI-powered content creation
     - [InVideo](https://www.tooljunction.io/ai-tools/invideo) - AI-powered video creation platform
+    - [MakeAIVideo](https://makeaivideo.ai) - AI video generation platform for creating short-form and marketing videos from text prompts
     - [ToolBaz](https://www.tooljunction.io/ai-tools/toolbaz) - Collection of AI-powered productivity tools
 
 - **Best GitHub Repositories for AI Tools**
