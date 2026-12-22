@@ -867,6 +867,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Glassdoor Interviews](https://www.glassdoor.co.in/Interview/index.htm) - Company-specific interview experiences
 - [AmbitionBox](https://www.ambitionbox.com/) - Interview experiences and company reviews
 - [LinkedIn Interview Prep](https://www.linkedin.com/interview-prep/)
+- [System Design Interview Questions](https://www.systemdesign.academy/system-design-interview-questions) - 51 system design interview questions with short answers, from a rate limiter to ChatGPT, each linked to a full walkthrough
 
 # Learning Resources
 
