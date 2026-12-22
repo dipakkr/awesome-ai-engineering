@@ -57,6 +57,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Cybersecurity & Ethical Hacking](#cybersecurity--ethical-hacking)
 - [Cloud Computing & DevOps](#cloud-computing--devops)
 - [Modern Frontend Technologies](#modern-frontend-technologies)
+- [MCPGate](https://mcpgate.norynta.com) - Free SHA-256 MCP manifest lockfile scanner and runtime guardrail
 
 ### 🔍 **Quick Access**
 - [Beginner-Friendly Resources](#beginner-friendly-resources)
