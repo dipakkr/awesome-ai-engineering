@@ -230,6 +230,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Replicate](https://replicate.com/)
     - [Google AI Studio (Gemini)](https://makersuite.google.com/)
     - [Anthropic Console (Claude)](https://claude.ai/)
+    - [X-APIKEY](https://x-apikey.com) - OpenAI-compatible multi-model gateway (LLMs, 4K images, XVoice TTS/STT, B2B catalog) with a daily Free Token check-in.
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
 
