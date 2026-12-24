@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [Voice-Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - MIT/CC0-1.0 catalog and CLI mapping 16 open speech, ASR, diarization, and voice-agent evaluation benchmarks (Zenodo DOI `10.5281/zenodo.25570051`)
 
 # Programming Languages & Frameworks
 
