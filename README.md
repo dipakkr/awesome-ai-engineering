@@ -349,6 +349,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [DigitalOcean](https://www.digitalocean.com/) - Developer-friendly cloud
 - [Linode](https://www.linode.com/) - Cloud computing platform
 - [Vultr](https://www.vultr.com/) - High-performance cloud servers
+- [Apidly Cloud](https://apidly.com/?utm_source=github.com&utm_medium=directory&utm_campaign=dir_2612) - Managed GPU servers for AI, billed by the second
 
 ## DevOps Tools
 - [Docker](https://www.docker.com/) - Containerization platform
