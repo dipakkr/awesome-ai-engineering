@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+- [LynxFlow](https://www.lynxflow.co/) - Curated bilingual directory of 410 AI tools across 20 categories with daily link checks, open JSON API, and companion AI engineering blog at [blog.lynxflow.co/en/](https://blog.lynxflow.co/en/).
 
 # Programming Languages & Frameworks
 
