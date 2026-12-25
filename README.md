@@ -231,6 +231,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Google AI Studio (Gemini)](https://makersuite.google.com/)
     - [Anthropic Console (Claude)](https://claude.ai/)
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
+    - [MartLLM](https://martllm.com) - OpenAI- and Anthropic-compatible endpoint over 1,400+ models from many sellers, with the price per call shown before you run one.
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
 
 
