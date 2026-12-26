@@ -867,7 +867,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Glassdoor Interviews](https://www.glassdoor.co.in/Interview/index.htm) - Company-specific interview experiences
 - [AmbitionBox](https://www.ambitionbox.com/) - Interview experiences and company reviews
 - [LinkedIn Interview Prep](https://www.linkedin.com/interview-prep/)
-- [OfferWoo](https://offerwoo.com/en/) - Resume- and JD-grounded EN/ZH interview prep & real-time assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback; 30-min/14-day free trial, then one-time packs from US$39.99 :heavy_dollar_sign:
+- [OfferWoo](https://offerwoo.com/en/) - Resume- and JD-grounded EN/ZH interview prep & real-time assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback (no OS exclusion); 30-min/14-day free trial, then one-time packs from US$39.99 :heavy_dollar_sign:
 
 # Learning Resources
 
