@@ -209,6 +209,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Transformers Course | Hugging Face](https://huggingface.co/course/chapter1)
     - [Prompt Engineering for Developers | OpenAI](https://platform.openai.com/docs/guides/prompt-engineering)
     - [Mastering LLMs | YouTube (AssemblyAI)](https://www.youtube.com/watch?v=zjkBMFhNj_g)
+    - [Gemini by Example](https://geminibyexample.com) - Hands-on, annotated Python examples for the Google Gemini API (`google-genai` SDK)
 
 - **Best GitHub Repositories to Follow**
     - [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM)
