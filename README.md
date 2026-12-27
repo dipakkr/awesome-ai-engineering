@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces
 
 # Programming Languages & Frameworks
 
