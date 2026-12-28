@@ -335,6 +335,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Nmap](https://nmap.org/) - Network discovery and security auditing
 - [Wireshark](https://www.wireshark.org/) - Network protocol analyzer
 - [Metasploit](https://www.metasploit.com/) - Penetration testing framework
+- [Datawren](https://datawren.norynta.com/) - MCP server and web address for live US building permits in Austin, Los Angeles, and Seattle, plus remote MCP server health checks with sources named.
 
 ---
 
