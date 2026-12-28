@@ -349,6 +349,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [DigitalOcean](https://www.digitalocean.com/) - Developer-friendly cloud
 - [Linode](https://www.linode.com/) - Cloud computing platform
 - [Vultr](https://www.vultr.com/) - High-performance cloud servers
+- [NoctHost](https://nocthost.com/nocthost-cloud) - Hourly-billed European NVMe cloud servers and multi-provider VPS platform
 
 ## DevOps Tools
 - [Docker](https://www.docker.com/) - Containerization platform
