@@ -232,6 +232,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Anthropic Console (Claude)](https://claude.ai/)
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
+    - [Alook (Open-Source Multiplayer Team Workspace for Local AI Agents)](https://alook.ai)
 
 
 
