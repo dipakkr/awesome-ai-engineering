@@ -296,6 +296,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [MetaMask](https://metamask.io/) - Ethereum wallet and gateway
 - [Remix IDE](https://remix.ethereum.org/) - Online Solidity IDE
 - [Foundry](https://book.getfoundry.sh/) - Fast Ethereum toolkit
+- [Norynta Runtime](https://runtime.norynta.com/) - Runtime for AI agents that tracks cost per successful task and enforces spending limits and tool-call permissions.
 
 ## Best GitHub Repositories
 - [Solidity Patterns](https://github.com/fravoll/solidity-patterns)
