@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open clinical & health AI knowledge platform with 5 installable `SKILL.md` skills, zero-auth read-only Remote MCP (`https://healthvietnam.com/mcp`, 12 tools), 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical & BHYT facilities (educational reference only, Zero-PHI)
 
 # Programming Languages & Frameworks
 
