@@ -1504,6 +1504,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 9. [Namecheap free .name Domain](https://nc.me/)
 10. [Autodesk Education software for students](https://www.autodesk.com/education/free-software/featured)
 11. [Invision Free app for Education](https://www.invisionapp.com/education-signup)
+12. [Student Perks Anywhere - Free tools and courses for students in any country, with eligibility for each](https://github.com/mamun-abdu/student-perks-anywhere)
 
 ## Student Fellowship Programs :v:
 1. [University Innovation Fellowship - Stanford University](http://universityinnovationfellows.org/)
@@ -1687,6 +1688,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 9. [Namecheap free .name Domain](https://nc.me/)
 10. [Autodesk Education software for students](https://www.autodesk.com/education/free-software/featured)
 11. [Invision Free app for Education](https://www.invisionapp.com/education-signup)
+12. [Student Perks Anywhere - Free tools and courses for students in any country, with eligibility for each](https://github.com/mamun-abdu/student-perks-anywhere)
 
 ## Student Fellowship Programs :v:
 1. [University Innovation Fellowship - Stanford University](http://universityinnovationfellows.org/)
