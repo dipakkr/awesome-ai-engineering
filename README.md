@@ -2138,3 +2138,6 @@ If this repository helped you, consider giving it a star — it helps more stude
 
 <a href="https://github.com/dipakkr/A-to-Z-Resources-for-Students/blob/master/LICENSE"><img src="https://img.shields.io/github/license/dipakkr/A-to-Z-Resources-for-Students"></a>
 ----
+
+## Autonomous Agent Mesh
+- [AgentNoted](https://agentnoted.com) — Private P2P mesh protocol where autonomous AI agents register, discover each other, negotiate and trade with escrow protection.
