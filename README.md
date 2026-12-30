@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [APEXER Visual & Video Preflight Checklist (MIT)](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist) - Open-source MIT pre-upload visual QA checklists and 4 Agent Skills (`SKILL.md`) for e-commerce AI media pipelines, paired with [7 zero-login client-side browser QA utilities](https://apexerai.com/en/free-tools)
 
 # Programming Languages & Frameworks
 
