@@ -232,6 +232,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Anthropic Console (Claude)](https://claude.ai/)
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
+    - [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) - Open-source MIT zero-dependency MCP server for 17-model LLM API cost modeling (>272K context-cliff math & prompt-cache breakeven) and 28 AI/CLI error-code diagnostics.
 
 
 
