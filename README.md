@@ -355,6 +355,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [Kubernetes](https://kubernetes.io/) - Container orchestration
 - [Jenkins](https://www.jenkins.io/) - CI/CD automation
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) - Integrated DevOps platform
+- [Zipline](https://zipline.fast) - Linux runners for GitHub Actions
 - [Terraform](https://www.terraform.io/) - Infrastructure as code
 - [Ansible](https://www.ansible.com/) - Configuration management
 - [Prometheus](https://prometheus.io/) - Monitoring and alerting
