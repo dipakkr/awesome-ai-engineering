@@ -95,6 +95,9 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [Global B2B Compliance MCP](https://github.com/ldc861117/global-b2b-compliance-mcp) - Zero-dependency MCP server for EU AI Act, GDPR, NIS2, DORA, and cross-border B2B compliance gates (156 v1.0.0 release assets)
+    - [Industrial Compliance Lab CAS MCP](https://github.com/ldc861117/industrial-compliance-lab-cas-mcp) - MCP server for CAS chemical/SDS, RoHS/REACH, and industrial regulatory preflight checks (155 v1.0.0 release assets)
+    - [JEV Perspective Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Multimodal AI safety & content-moderation gate MCP server for video/VLM/prompt-injection defense (155 v1.0.0 release assets)
 
 # Programming Languages & Frameworks
 
