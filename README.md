@@ -232,6 +232,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Anthropic Console (Claude)](https://claude.ai/)
     - [OpenRouter (Multi-LLM API Playground)](https://openrouter.ai/)
     - [LangChain + OpenAI Agent Playground](https://github.com/langchain-ai/langchain)
+	- [Jarbird](https://jarbird.com) - OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 
 
 
