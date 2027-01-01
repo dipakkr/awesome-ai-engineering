@@ -95,6 +95,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
     - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
     - [Awesome AI Tools](https://github.com/dipakkr/awesome-ai-tools)
     - [Awesome ChatGPT](https://github.com/f/awesome-chatgpt-prompts)
+    - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) MCP coordination hub connecting Claude Code, Codex CLI, Cursor, Gemini CLI, and OpenCode in shared rooms
 
 # Programming Languages & Frameworks
 
