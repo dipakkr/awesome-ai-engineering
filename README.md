@@ -107,6 +107,7 @@ When I was in college, I missed a lot of opportunities like hackathons, conferen
 - [freeCodeCamp](https://www.freecodecamp.org/) - Free coding curriculum
 - [Scratch](https://scratch.mit.edu/) - Visual programming for kids and beginners
 - [Khan Academy Computing](https://www.khanacademy.org/computing) - Computer science fundamentals
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to extract DESIGN.md specs, Tailwind v4 tokens, typography, and color palettes from any live page for AI coding agents.
 
 ## Python
 
